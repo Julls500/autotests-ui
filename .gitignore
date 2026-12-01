@@ -1,0 +1,28 @@
+# ─── Python ───
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ─── Виртуальные окружения ───
+.venv/
+venv/
+env/
+
+# ─── PyCharm / IDE ───
+.idea/
+.vscode/
+
+# ─── Allure ───
+allure-results/
+allure-report/
+
+# ─── Playwright ───
+browser-state.json
+.pytest_cache/
+playwright-report/
+test-results/
+
+# ─── Прочее ───
+*.log
+.DS_Store
+Thumbs.db
