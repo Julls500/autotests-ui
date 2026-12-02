@@ -29,3 +29,6 @@ Thumbs.db
 
 # Playwright traces
 tracing/
+
+# Playwright videos
+videos/
