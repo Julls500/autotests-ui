@@ -6,6 +6,7 @@ from elements.file_input import FileInput
 from elements.icon import Icon
 from elements.image import Image
 from elements.text import Text
+from pathlib import Path
 
 
 class ImageUploadWidgetComponent(BaseComponent):
@@ -64,5 +65,5 @@ class ImageUploadWidgetComponent(BaseComponent):
     def click_remove_image_button(self):
         self.remove_button.click()
 
-    def upload_preview_image(self, file: str):
+    def upload_preview_image(self, file: str | Path):
         self.upload_input.set_input_files(file)
