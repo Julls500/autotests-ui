@@ -2,8 +2,6 @@ import allure
 from playwright.sync_api import Playwright, Page
 from config import settings, Browser
 
-from config import settings  # Импортируем настройки
-
 
 def initialize_playwright_page(
         playwright: Playwright,
