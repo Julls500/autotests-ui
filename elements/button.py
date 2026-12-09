@@ -21,8 +21,7 @@ class Button(BaseElement):
 
     def check_disabled(self, nth: int = 0, **kwargs):
         step = f'Checking that {self.type_of} "{self.name}" is disabled'
-        with allure.step(step):
-            # Добавили аргумент nth и передаем его в get_locator
+        with allure.step(step): # Добавили аргумент nth и передаем его в get_locator
             locator = self.get_locator(nth, **kwargs)
             logger.info(step)
             expect(locator).to_be_disabled()
