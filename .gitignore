@@ -1,34 +1,26 @@
-# ─── Python ───
-__pycache__/
+# pycharm
+.idea
+.vscode
+
+# python
+.venv
+venv
+__pycache__
 *.py[cod]
 *$py.class
 
-# ─── Виртуальные окружения ───
-.venv/
-venv/
-env/
+# allure
+allure-results
+allure-report
 
-# ─── PyCharm / IDE ───
-.idea/
-.vscode/
-
-# ─── Allure ───
-allure-results/
-allure-report/
-
-# ─── Playwright ───
-browser-state.json
-.pytest_cache/
-playwright-report/
-test-results/
-
-# ─── Прочее ───
+# testing artifacts
+*.html
+!templates/index.html
+*.json
+videos
+tracing
+.pytest_cache
+test-results
+playwright-report
 *.log
 .DS_Store
-Thumbs.db
-
-# Playwright traces
-tracing/
-
-# Playwright videos
-videos/
