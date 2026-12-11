@@ -1,7 +1,7 @@
 from playwright.sync_api import Page
-from components.base_component import BaseComponent
 from elements.input import Input
 import allure
+from components.base_component import BaseComponent
 
 
 class LoginFormComponent(BaseComponent):
