@@ -14,9 +14,9 @@ allure-results
 allure-report
 
 # testing artifacts
-*.html
-!templates/index.html
-*.json
+#*.html
+#!templates/index.html
+#*.json
 videos
 tracing
 .pytest_cache
